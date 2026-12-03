@@ -1,6 +1,6 @@
 # Hi there, I'm Yasin Eniş 👋
 
-I'm a last-year Computer Engineering student passionate about technology and eager to learn and contribute to exciting projects.
+I'm a Final-year Computer Engineering student passionate about technology and eager to learn and contribute to exciting projects.
 
 
 ## 🛠️ Skills
