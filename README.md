@@ -1,6 +1,6 @@
 # Hi there, I'm Yasin Eniş 👋
 
-I'm a third-year Computer Engineering student passionate about technology and eager to learn and contribute to exciting projects.
+I'm a last-year Computer Engineering student passionate about technology and eager to learn and contribute to exciting projects.
 
 
 ## 🛠️ Skills
@@ -37,7 +37,6 @@ I'm a third-year Computer Engineering student passionate about technology and ea
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Operating Systems
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## 🏫 Education
