@@ -43,7 +43,7 @@ I'm a Final-year Computer Engineering student passionate about technology and ea
 
 - **University:** Recep Tayyip Erdoğan University  
 - **Program:** Bachelor of Science in Computer Engineering  
-- **Year:** Third Year (Expected Graduation: 2027)  
+- **Year:** Final Year (Expected Graduation: 2027)  
 
 ## 📫 Contact Me
 
