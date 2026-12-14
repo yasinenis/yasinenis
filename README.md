@@ -47,8 +47,8 @@ I'm a Final-year Computer Engineering student passionate about technology and ea
 
 ## 📫 Contact Me
 
-- Email: [yasin.enis.tr@gmail.com](mailto:yasin.enis.tr@gmail.com)
-- website : [www.yasinenis.dev](https://www.yasinenis.dev) 
-- LinkedIn: [yasin-eniş](https://www.linkedin.com/in/yasin-eniş/)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasin-enis)
+[![Portfolio](https://img.shields.io/badge/Portfolio-yasinenis.dev-0C8261?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yasinenis.dev)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasin.enis.tr@gmail.com)
 
 🎉 **Profilimi ziyaret ettiğiniz için teşekkür ederim! Yeni projelerle tekrar görüşmek üzere!**
